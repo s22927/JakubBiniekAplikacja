@@ -1,5 +1,7 @@
+import { Layout } from "./components/Layout";
+
 function App() {
-  return <>Aplikacja Jakub Biniek</>;
+  return <Layout>Aplikacja Jakub Biniek</Layout>;
 }
 
 export default App;
