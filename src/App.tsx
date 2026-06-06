@@ -1,7 +1,10 @@
 import { Layout } from "./components/Layout";
+import { TaskDashboardPage } from "./components/TaskDashboardPage";
 
-function App() {
-  return <Layout>Aplikacja Jakub Biniek</Layout>;
+export function App() {
+  return (
+    <Layout>
+      <TaskDashboardPage />
+    </Layout>
+  );
 }
-
-export default App;
